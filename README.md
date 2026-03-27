@@ -1,1 +1,1 @@
-![KJooolee's GitHub stats](https://github-readme-stats.vercel.app/api?username=KJooolee&show_icons=true&theme=tokyonight) 
+[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=kij_leee)](https://solved.ac/kij_leee)
